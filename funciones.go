@@ -107,3 +107,6 @@ func EstaOrdenadaAscendente(pila *Pila) bool{
 	}
 	return ordenada
 }
+// Funciones desarrolladas en la rama developers:
+// Codigo 3: Encontrar elemento maximo
+// Codigo 4: Verificar pila ordenada ascendente
